@@ -252,8 +252,8 @@
                             $mail = new PHPMailer;
 
                             // $value = '154';
-                            // $sender = array("rejwancse10@gmail.com","jkkniuelection@gmail.com","rejwanahmed143342@gmail.com");
-                            // $sender_pass = array('g_odvut143342','jkkniu_2021_election','g_odvut143342');
+                            // $sender = array("jkkniuelection@gmail.com");
+                            // $sender_pass = array('jkkniu_2021_election');
                             $sender_email = array();
                             $sender_pass = array();
                             while($row = mysqli_fetch_assoc($admin_email_sending_id_qry_res))
@@ -263,7 +263,7 @@
                                 array_push($sender_email, $email);
                                 array_push($sender_pass, $pass);
                             }
-                            // $receiver = array("rejwanahmed143342@gmail.com", "rejwancse10@gmail.com","riadul1329@gmail.com");
+                            // $receiver = array("riadul1329@gmail.com");
                             $receiver = $teacher_email[$i];
                             // $mail->isSMTP(); // for localhost use enable this line otherwise don't use it
                             for($j=0;$j<$total_sending_id;$j++)
@@ -363,10 +363,10 @@
             array_push($sender_email, $email);
             array_push($sender_pass, $pass);
         }
-        // $sender = array("rejwancse10@gmail.com","jkkniuelection@gmail.com","rejwanahmed143342@gmail.com");
-        // $sender_pass = array('g_odvut143342','jkkniu_2021_election','g_odvut143342');
+        // $sender = array("jkkniuelection@gmail.com");
+        // $sender_pass = array('jkkniu_2021_election');
 
-        // $receiver = array("rejwanahmed143342@gmail.com", "rejwancse10@gmail.com","riadul1329@gmail.com");
+        // $receiver = array("riadul1329@gmail.com");
         // $mail->isSMTP(); // for localhost use enable this line otherwise don't use it
         for($i=0,$j=0;$i<sizeof($teacher_email);$i++)
         {
