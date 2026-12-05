@@ -45,6 +45,17 @@ The JKKNIU Online Voting System is a full-stack PHP/MySQL web application that d
 
 ---
 
+## 📸 Screenshots
+
+> *Screenshots will be added here.*
+
+<!-- Add your screenshots below -->
+<!-- ![Admin Login](screenshots/admin_login.png) -->
+<!-- ![Admin Dashboard](screenshots/admin_dashboard.png) -->
+<!-- ![Voter Panel](screenshots/voter_panel.png) -->
+
+---
+
 ## 📁 Project Structure
 
 ```
@@ -80,7 +91,7 @@ online_voting_system/
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/your-username/online_voting_system.git
+git clone https://github.com/RejwanAhmed/online_voting_system.git
 cd online_voting_system
 ```
 
