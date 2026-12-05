@@ -45,16 +45,6 @@ The JKKNIU Online Voting System is a full-stack PHP/MySQL web application that d
 
 ---
 
-## 📸 Screenshots
-
-### Admin Login
-![Admin Login](screenshots/admin_login.png)
-
-### Admin Dashboard
-![Admin Dashboard](screenshots/admin_dashboard.png)
-
----
-
 ## 📁 Project Structure
 
 ```
